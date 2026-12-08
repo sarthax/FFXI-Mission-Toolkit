@@ -447,12 +447,11 @@ def test_observed_paths_cover_exactly_the_library_keys_and_never_claim_execution
         paths = part["observed_paths"]
         assert paths["execution_tested"] is False
         assert paths["xiheadless_loader"]["status"] == "ACCEPTS"
-        assert paths["source"].startswith("xiheadless-main@e5e80350711d5d2ec814c893a17c63baf3ef98a9")
+        assert paths["source"].startswith("xiheadless-main@edb413bcba7a3fef4c5fcf7e06966c0d86dbc675")
     mcp = {p["native_key"]: p["observed_paths"]["mcp_task_start"] for p in parts}
-    assert [k for k, v in mcp.items() if v["status"] == "ACCEPTS"] == ["wait_ms"]
-    assert {mcp[k]["reason"] for k in ("invite", "accept_invite")} == {"scenario_legacy_actions_not_supported"}
+    assert [k for k, v in mcp.items() if v["status"] == "ACCEPTS"] == ["walk_to", "wait_ms"]
+    assert {mcp[k]["reason"] for k in ("invite", "accept_invite")} == {"scenario_resource_actions_not_yet_supported"}
     assert {mcp[k]["reason"] for k in ("x_near", "zone", "hpp")} == {"scenario_expectations_not_yet_supported"}
-    assert mcp["walk_to"]["reason"] == "scenario_resource_actions_not_yet_supported"
     # the registry export carries the same data the UI reads
     exported = {p["native_key"]: p["observed_paths"] for p in lib.export_registry()["actions"] + lib.export_registry()["checks"]}
     assert exported.keys() == mcp.keys()

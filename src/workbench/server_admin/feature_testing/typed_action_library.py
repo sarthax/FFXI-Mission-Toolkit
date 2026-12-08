@@ -211,17 +211,18 @@ def _derive_parts() -> tuple[dict[str, dict], dict[str, dict]]:
 _ACTION_DEFS, _CHECK_DEFS = _derive_parts()
 
 
-# What the local verification observed when each native key was fed to XiHeadless' own loaders (an offline harness
-# around ScenarioFileValidation.CheckStructure and ScenarioTaskTools.Start; nothing was executed against a client).
+# Whether XiHeadless' MCP ``task_scenario_start`` admits each native key, as defined by the Headless-owned contract mirrored in
+# test_fixtures/headless_mcp_contract/ (checked there against offline stubs; test_headless_mcp_contract.py keeps this table
+# equal to the mirror). Loader acceptance is still the earlier local verification: an offline harness around
+# ScenarioFileValidation.CheckStructure; nothing was executed against a client.
 # This is an observation about acceptance, not about behaviour: a key the loader accepts may still not be dispatched.
-_PATHS_SOURCE = ("xiheadless-main@e5e80350711d5d2ec814c893a17c63baf3ef98a9:Brains/ScenarioFileValidation.cs"
-                 " + ScenarioTaskTools.Start, as recorded in sarthax/FFXI-Mission-Toolkit#1456")
+_PATHS_SOURCE = ("xiheadless-main@edb413bcba7a3fef4c5fcf7e06966c0d86dbc675:Mcp/ScenarioTaskTools.cs (headless-toolkit-mcp v1);"
+                 " loader acceptance from Brains/ScenarioFileValidation.cs at e5e80350 (sarthax/FFXI-Mission-Toolkit#1456)")
 _MCP_RESOURCE = "scenario_resource_actions_not_yet_supported"
-_MCP_LEGACY = "scenario_legacy_actions_not_supported"
 _MCP_EXPECT = "scenario_expectations_not_yet_supported"
-_MCP_REJECTS = {"walk_to": _MCP_RESOURCE, "talk_npc": _MCP_RESOURCE, "examine_npc": _MCP_RESOURCE,
-                "event_update": _MCP_RESOURCE, "event_finish": _MCP_RESOURCE, "rest_hp": _MCP_RESOURCE,
-                "engage": _MCP_RESOURCE, "invite": _MCP_LEGACY, "accept_invite": _MCP_LEGACY,
+_MCP_REJECTS = {"talk_npc": _MCP_RESOURCE, "examine_npc": _MCP_RESOURCE, "event_update": _MCP_RESOURCE,
+                "event_finish": _MCP_RESOURCE, "rest_hp": _MCP_RESOURCE, "engage": _MCP_RESOURCE,
+                "invite": _MCP_RESOURCE, "accept_invite": _MCP_RESOURCE,
                 **{key: _MCP_EXPECT for key in ("x_near", "event_active", "event_id", "event_param0", "zone", "hpp",
                                                 "party_members_gt", "entities_gt")}}
 

@@ -63,11 +63,14 @@ exported as is. The export's shape was checked against the rules recorded in the
 (`docs/workbench/SCENARIO_1411_LOCAL_VERIFICATION.md`, PR #1456) by a mirror in the node test, not by the real validator.
 
 **Observed paths.** Each registry action and check carries `observed_paths`: whether the XiHeadless file loader and the
-MCP `task_scenario_start` path accepted that key when the local verification fed it to them (at XiHeadless
-`e5e8035071`), with the MCP rejection reason where there was one. At that commit the loader accepted all 18 keys (action-only only as
-exported), and MCP accepted only `wait_ms`: other actions are rejected as `scenario_resource_actions_not_yet_supported`,
-`invite`/`accept_invite` as `scenario_legacy_actions_not_supported`, and every check as
-`scenario_expectations_not_yet_supported`. The builder shows this beside the chosen step type and on each step. It
+MCP `task_scenario_start` path accept that key, with the MCP rejection reason where there is one. The loader column is the
+local verification at XiHeadless `e5e8035071` (all 18 keys, action-only only as exported). The MCP column follows the
+Headless-owned `headless-toolkit-mcp` v1 contract (XiHeadless `edb413bcba`), mirrored in
+`test_fixtures/headless_mcp_contract/`: `wait_ms` and `walk_to` are admitted; the other actions, including
+`invite`/`accept_invite`, are rejected as `scenario_resource_actions_not_yet_supported`; every check is rejected as
+`scenario_expectations_not_yet_supported`. At `e5e8035071` only `wait_ms` was admitted and the invite keys were
+`scenario_legacy_actions_not_supported`. The mirror is a copy: Toolkit tests cannot see a later Headless change.
+The builder shows this beside the chosen step type and on each step. It
 is acceptance only: `execution_tested` is always false, and nothing here says the runner dispatches a key. One later live run (see the runner follow-up in `SCENARIO_1411_LOCAL_VERIFICATION.md`) showed the runner dispatching `walk_to` but failing its `x_near` check, so it does not change any row. The table is
 a snapshot and goes stale if XiHeadless changes; a test pins the keys against the library so a new key cannot be added
 without a decision about its row.
