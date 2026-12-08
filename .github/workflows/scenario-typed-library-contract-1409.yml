@@ -10,6 +10,8 @@ on:
       - "src/workbench/server_admin/feature_testing/typed_action_library.py"
       - "test_fixtures/test_typed_action_library_1409.py"
       - "test_fixtures/scenario_suite_typed_registry_1409.json"
+      - "test_fixtures/headless_mcp_contract/**"
+      - "test_fixtures/test_headless_mcp_contract.py"
       - ".github/workflows/scenario-typed-library-contract-1409.yml"
   workflow_dispatch:
 permissions:
@@ -41,4 +43,4 @@ jobs:
       - name: Typed action library parity with the crosswalk fixture and the phase-2 guard
         env:
           PYTHONPATH: "src:."
-        run: python -m pytest -q test_fixtures/test_typed_action_library_1409.py
+        run: python -m pytest -q test_fixtures/test_typed_action_library_1409.py test_fixtures/test_headless_mcp_contract.py

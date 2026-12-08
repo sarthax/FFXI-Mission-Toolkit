@@ -1,0 +1,87 @@
+{
+  "contract": "headless-toolkit-mcp",
+  "version": 1,
+  "owner": "sarthax/xiheadless-dsp",
+  "consumer": "sarthax/FFXI-Mission-Toolkit (byte-identical mirror in test_fixtures/headless_mcp_contract/)",
+  "observed_at_base": "edb413bcba7a3fef4c5fcf7e06966c0d86dbc675",
+  "evidence": "Offline stubs only. Admission and reply shapes; nothing here shows that an action works in game.",
+  "scenario_admission": {
+    "note": "task_scenario_start on a one-step scenario. null = admitted; otherwise the refusal error_code.",
+    "actions": {
+      "wait_ms": null,
+      "walk_to": null,
+      "talk_npc": "scenario_resource_actions_not_yet_supported",
+      "examine_npc": "scenario_resource_actions_not_yet_supported",
+      "event_update": "scenario_resource_actions_not_yet_supported",
+      "event_finish": "scenario_resource_actions_not_yet_supported",
+      "rest_hp": "scenario_resource_actions_not_yet_supported",
+      "engage": "scenario_resource_actions_not_yet_supported",
+      "invite": "scenario_resource_actions_not_yet_supported",
+      "accept_invite": "scenario_resource_actions_not_yet_supported"
+    },
+    "action_samples": {
+      "wait_ms": 0, "walk_to": [0, 0], "talk_npc": 1, "examine_npc": 1, "event_update": 1,
+      "event_finish": 1, "rest_hp": 50, "engage": 1, "invite": 1, "accept_invite": true
+    },
+    "checks": {
+      "x_near": "scenario_expectations_not_yet_supported",
+      "event_active": "scenario_expectations_not_yet_supported",
+      "event_id": "scenario_expectations_not_yet_supported",
+      "event_param0": "scenario_expectations_not_yet_supported",
+      "zone": "scenario_expectations_not_yet_supported",
+      "hpp": "scenario_expectations_not_yet_supported",
+      "party_members_gt": "scenario_expectations_not_yet_supported",
+      "entities_gt": "scenario_expectations_not_yet_supported"
+    },
+    "check_samples": {
+      "x_near": 0, "event_active": true, "event_id": 1, "event_param0": 1,
+      "zone": 1, "hpp": 1, "party_members_gt": 0, "entities_gt": 0
+    }
+  },
+  "walk_to": {
+    "admitted": [
+      [0, 0],
+      [0, 0, 0],
+      {"coords": [0, 0]},
+      {"coords": [0, 0, 0], "timeout_ms": 1, "stall_ms": 3600000},
+      {"coords": [0, 0], "arrive_radius": 5}
+    ],
+    "refused_code": "scenario_invalid",
+    "refused": [
+      [0],
+      {"coords": [0, 0], "timeout_ms": 0},
+      {"coords": [0, 0], "arrive_radius": 51},
+      {"coords": [0, 0], "speed": 1}
+    ]
+  },
+  "party_tools": {
+    "note": "Direct tools keep the legacy shape: no accepted/outcome/error_code. ok:true means dispatched, never that a roster changed.",
+    "invite_to_party": {"ok": true},
+    "accept_party_invite_none_pending": {"ok": false, "error": "none pending"}
+  },
+  "task_cancel": {
+    "note": "Replies below are synthetic: operation_id is a placeholder. A reply is a request acknowledgment, never proof the task stopped.",
+    "replies": {
+      "running": {"ok": true, "operation_id": "synthetic-op", "code": "cancelled", "state": null, "note": "cancellation_is_a_request_not_completion"},
+      "finished": {"ok": false, "operation_id": "synthetic-op", "code": "already_finished", "state": "completed", "note": "cancellation_is_a_request_not_completion"},
+      "unknown": {"ok": false, "operation_id": "synthetic-op", "code": "unknown_operation", "state": null, "note": "cancellation_is_a_request_not_completion"}
+    },
+    "draft_protocol_code": {
+      "cancelled": "cancellation_requested",
+      "already_finished": "already_terminal",
+      "unknown_operation": "unknown_operation"
+    }
+  },
+  "task_state_to_draft_protocol": {
+    "running": "running",
+    "completed": "completed",
+    "failed": "failed",
+    "cancelled": "cancelled",
+    "abandoned": "interrupted"
+  },
+  "scenario_progress": {
+    "task_status_key": "scenario",
+    "progress_fields": ["run_id", "total_steps", "completed_steps", "current_step", "evidence"],
+    "task_scenario_status": "same progress fields at top level, plus progress_available"
+  }
+}
