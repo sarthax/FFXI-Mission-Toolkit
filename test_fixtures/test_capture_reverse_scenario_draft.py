@@ -147,10 +147,71 @@ def test_missing_tables_and_bounded_output_are_explicit():
     con.close()
 
 
+def test_schema_drift_is_reported_and_compatible_tables_continue():
+    con = synthetic_index()
+    con.execute("ALTER TABLE capture_eventview DROP COLUMN message_number")
+    con.execute("ALTER TABLE capture_raw_packets ADD COLUMN synthetic_extra TEXT")
+    before = con.total_changes
+
+    result = reconstruct_observed_draft(con, 1)
+
+    assert result["review_gaps"].count("CAPTURE_TABLE_SCHEMA_MISMATCH") == 1
+    assert result["schema_mismatches"] == [{
+        "table": "capture_eventview",
+        "missing_columns": ["message_number"],
+    }]
+    assert "capture_eventview" not in {s["table"] for s in result["streams"]}
+    assert "capture_events" in {s["table"] for s in result["streams"]}
+    assert "capture_raw_packets" in {s["table"] for s in result["streams"]}
+    assert result["classification"] == "OBSERVED_ONLY"
+    assert result["verdict"] == "UNKNOWN"
+    assert result["normative_expected"] is None
+    assert result["execution_enabled"] is False
+    assert con.total_changes == before
+    con.close()
+
+
+def test_schema_drift_reports_all_missing_columns_and_skips_only_that_table():
+    con = synthetic_index()
+    con.execute("ALTER TABLE capture_eventview DROP COLUMN message_number")
+    con.execute("ALTER TABLE capture_eventview DROP COLUMN mes_num")
+
+    result = reconstruct_observed_draft(con, 1)
+
+    assert result["schema_mismatches"] == [{
+        "table": "capture_eventview",
+        "missing_columns": ["mes_num", "message_number"],
+    }]
+    assert "capture_eventview" not in {s["table"] for s in result["streams"]}
+    assert "capture_events" in {s["table"] for s in result["streams"]}
+    con.close()
+
+
+def test_schema_drift_check_is_read_only():
+    con = synthetic_index()
+    con.execute("ALTER TABLE capture_raw_packets DROP COLUMN source_native_id")
+    con.commit()
+    before = con.total_changes
+    con.execute("PRAGMA query_only=ON")
+
+    result = reconstruct_observed_draft(con, 1)
+
+    assert result["schema_mismatches"] == [{
+        "table": "capture_raw_packets",
+        "missing_columns": ["source_native_id"],
+    }]
+    assert con.total_changes == before
+    assert result["verdict"] == "UNKNOWN"
+    con.close()
+
+
 def main():
     test_synthetic_observations_do_not_become_expected_or_pass()
     test_locator_ambiguity_and_mismatched_hash_fail_closed()
     test_missing_tables_and_bounded_output_are_explicit()
+    test_schema_drift_is_reported_and_compatible_tables_continue()
+    test_schema_drift_reports_all_missing_columns_and_skips_only_that_table()
+    test_schema_drift_check_is_read_only()
     print("synthetic reverse-capture draft regression: PASS")
 
 
