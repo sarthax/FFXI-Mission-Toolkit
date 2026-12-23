@@ -108,11 +108,24 @@ def reconstruct_observed_draft(
                       "CROSS_STREAM_CLOCK_ALIGNMENT_UNPROVEN"}
     truncated_tables: list[str] = []
     missing_tables: list[str] = []
+    schema_mismatches: list[dict] = []
     event_rows: list[dict] = []
 
     for table, fields, ordering, basis in _SOURCES:
         if not _exists(con, table):
             missing_tables.append(table)
+            continue
+        required_columns = set(fields.split(","))
+        available_columns = {
+            row[1] for row in con.execute(f"PRAGMA table_info({table})")
+        }
+        missing_columns = sorted(required_columns - available_columns)
+        if missing_columns:
+            schema_mismatches.append({
+                "table": table,
+                "missing_columns": missing_columns,
+            })
+            gaps.add("CAPTURE_TABLE_SCHEMA_MISMATCH")
             continue
         cursor = con.execute(
             f"SELECT {fields} FROM {table} WHERE capture_id=? ORDER BY {ordering} LIMIT ?",
@@ -188,6 +201,7 @@ def reconstruct_observed_draft(
         "streams": list(streams.values()),
         "interaction_candidates": interactions,
         "missing_tables": missing_tables,
+        "schema_mismatches": schema_mismatches,
         "truncated_tables": truncated_tables,
         "review_gaps": sorted(gaps),
         "limitations": [
