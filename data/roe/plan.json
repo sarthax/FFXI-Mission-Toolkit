@@ -217,7 +217,7 @@
    "group": "A.M.A.N. Validator",
    "title": "Monthly objectives that award Deeds of Heroism",
    "built": true,
-   "note": "Server b5ba075707. Needs the game server rebuilt. Chocobo Races also needs chocobo racing and race viewing switched on. Monthly reset is on the first of the month (Japan time).",
+   "note": "Server b5ba075707. Needs the game server rebuilt. Chocobo Races also needs chocobo racing and race viewing switched on. Monthly reset is on the first of the month (Japan time). The client menu rotates monthlies: Chocobo Races is listed in January, April, July and October; Experience Chains in February, May, August and November (inferred from dates in the client data).",
    "objectives": [],
    "steps": [
     {
