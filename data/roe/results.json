@@ -1,0 +1,178 @@
+{
+ "results": {
+  "step:guide-bastok:take": {
+   "status": "pass",
+   "note": "Passed in game (first slice test)",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-bastok:cs": {
+   "status": "pass",
+   "note": "Passed in game (first slice test)",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-bastok:reward": {
+   "status": "pass",
+   "note": "Passed in game (first slice test)",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-sandoria:cs": {
+   "status": "pass",
+   "note": "Passed in game: cutscene correct and doll appears",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:menu:list": {
+   "status": "pass",
+   "note": "Passed in game (first slice test)",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:menu:take": {
+   "status": "pass",
+   "note": "Passed in game (first slice test)",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:menu:multi": {
+   "status": "pass",
+   "note": "Passed in game (first slice test)",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:menu:done": {
+   "status": "pass",
+   "note": "Passed in game (first slice test)",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:rewards:sparks": {
+   "status": "pass",
+   "note": "Passed in game (first slice test)",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:tbt-start:offer": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:tbt-start:accept": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "npc:isakoth": {
+   "status": "partial",
+   "note": "Guide passed; shop untested",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "npc:rolandienne": {
+   "status": "partial",
+   "note": "Guide passed; shop untested",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "npc:nantoto": {
+   "status": "partial",
+   "note": "Offer and accept passed",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-windurst:intro": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25 (owner).",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-windurst:take": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25 (owner).",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-windurst:cs": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25 (owner).",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-windurst:reward": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25 (owner). Also seen in the database: objective complete, +300 sparks, Memorandoll held.",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-windurst:item": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25 (owner). Also seen in the database: objective complete, +300 sparks, Memorandoll held.",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-windurst:keyitem": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25 (owner).",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-adoulin:intro": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25 (owner).",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-adoulin:take": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25 (owner).",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-adoulin:cs": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25 (owner).",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-adoulin:reward": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25 (owner).",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-adoulin:item": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25 (owner).",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-adoulin:keyitem": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25 (owner).",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:shop-open:adoulin": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25 (owner): shop works.",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:shop-buy:single": {
+   "status": "pass",
+   "note": "Passed in game 2026-12-25 (owner): bought two items, both received, sparks dropped by the same amount.",
+   "by": "owner",
+   "updated": "2026-12-25"
+  }
+ },
+ "log": [
+  {
+   "date": "2026-12-25",
+   "text": "Tracker created. Passed so far: guide cutscenes and doll, objective menu take/set/complete, sparks and exp, Teleports by Twilight offer and accept. Next: telepoint cutscenes, sparks shop."
+  }
+ ]
+}

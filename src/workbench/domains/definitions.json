@@ -116,7 +116,7 @@
       "compare": "Drop pool parity per zone / point type."
     },
     "roe": {
-      "label": "Records of Eminence", "archetype": "framework.progression",
+      "label": "Records of Eminence", "archetype": "system.roe",
       "summary": "Numbered objective records with categories, targets, rewards and unlock chains.",
       "wiki": {"categories": ["Records of Eminence", "Records of Eminence NPC"],
                "templates": ["Key Item Header", "Key Item Acquisition Instance", "Key Item Use Instance"],
@@ -124,7 +124,7 @@
       "children": ["General", "Unity", "Tutorial", "Quests", "Vanabout"],
       "entities": [
         {"kind": "Record", "fields": ["record id", "category", "objective / target", "count", "reward (sparks, exp, items)", "unlock prerequisite", "repeatable"],
-         "server_globs": ["scripts/globals/roe.lua", "scripts/globals/roe/*", "scripts/enum/roe.lua"], "edit": null}
+         "server_globs": ["scripts/globals/roe.lua", "scripts/globals/roe_records.lua", "scripts/globals/sparkshop.lua", "scripts/globals/nantoto.lua", "scripts/globals/roe/*", "scripts/enum/roe.lua"], "edit": null}
       ],
       "compare": "Record id list and rewards target vs reference."
     },

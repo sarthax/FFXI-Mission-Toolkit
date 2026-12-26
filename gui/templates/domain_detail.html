@@ -154,6 +154,19 @@ th.vwc1,td.vwc1,th.vwc2,td.vwc2{width:120px;min-width:120px;white-space:nowrap}.
 <script src="/static/run_geo.js?v=1"></script>
 {% endif %}
 
+{% if d.archetype == "system.roe" %}
+<section id="roe-root">
+<h2>Records of Eminence test tracker <a class="chip" href="/domains/roe/overview.json" target="_blank">json</a></h2>
+<div id="roe-sum"></div>
+<div id="roe-tabs" style="margin:8px 0"></div>
+<div id="roe-filter"><input id="roe-q" placeholder="filter by name, id or text" size="36">
+<select id="roe-f"><option value="">all statuses</option><option value="untested">untested</option><option value="pass">pass</option><option value="partial">partial</option><option value="fail">fail</option><option value="blocked">blocked</option><option value="not_built">not built</option></select></div>
+<div id="roe-body"></div>
+<p class="muted">Tests and NPCs are in data/roe/plan.json, objectives and rewards in catalog.json (scripts/build_roe_domain.py), recorded results in results.json. Pass means seen working in game.</p>
+</section>
+<script src="/static/roe.js?v=4"></script>
+{% endif %}
+
 {% if d.archetype == "system.survival_guides" %}
 <section id="sg-root">
 <h2>Survival Guides <a class="chip" href="/domains/survival_guides/overview.json" target="_blank">json</a></h2>

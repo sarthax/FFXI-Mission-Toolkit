@@ -11982,6 +11982,34 @@ async def kupopower_mark(request: Request):
         raise HTTPException(status_code=400, detail=str(ex))
 
 
+@app.get("/domains/roe/overview.json")
+def roe_overview_json():
+    from workbench.domains import roe
+    return JSONResponse(roe.overview())
+
+
+@app.post("/domains/roe/mark")
+async def roe_mark(request: Request):
+    from workbench.domains import roe
+    b = await request.json()
+    try:
+        return JSONResponse(roe.mark(str(b.get("key", "")), str(b.get("status", "")), str(b.get("note", ""))))
+    except KeyError as ex:
+        raise HTTPException(status_code=404, detail=str(ex))
+    except ValueError as ex:
+        raise HTTPException(status_code=400, detail=str(ex))
+
+
+@app.post("/domains/roe/log")
+async def roe_log(request: Request):
+    from workbench.domains import roe
+    b = await request.json()
+    try:
+        return JSONResponse(roe.add_log(str(b.get("text", ""))))
+    except ValueError as ex:
+        raise HTTPException(status_code=400, detail=str(ex))
+
+
 @app.get("/domains/salvage/overview.json")
 def salvage_overview_json():
     from workbench.domains import salvage as slv

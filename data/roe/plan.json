@@ -1,0 +1,1380 @@
+{
+ "tests": [
+  {
+   "id": "guide-bastok",
+   "group": "Records of Eminence: start and guides",
+   "title": "First Step Forward with Isakoth (Bastok Markets)",
+   "built": true,
+   "note": "",
+   "objectives": [
+    1
+   ],
+   "steps": [
+    {
+     "id": "intro",
+     "text": "Without the memorandoll, Isakoth plays the how-to-begin cutscene (event 25)"
+    },
+    {
+     "id": "take",
+     "text": "Take objective 1 First Step Forward from the menu"
+    },
+    {
+     "id": "cs",
+     "text": "Speaking to Isakoth plays the completion cutscene (event 24) with the doll"
+    },
+    {
+     "id": "reward",
+     "text": "Objective completes and awards the correct sparks and experience"
+    },
+    {
+     "id": "item",
+     "text": "First-time bonus item (6x item 4376) is received"
+    },
+    {
+     "id": "keyitem",
+     "text": "Memorandoll key item is received"
+    }
+   ]
+  },
+  {
+   "id": "guide-sandoria",
+   "group": "Records of Eminence: start and guides",
+   "title": "First Step Forward with Rolandienne (Southern San d'Oria)",
+   "built": true,
+   "note": "",
+   "objectives": [
+    1
+   ],
+   "steps": [
+    {
+     "id": "intro",
+     "text": "Without the memorandoll, Rolandienne plays the how-to-begin cutscene (event 994)"
+    },
+    {
+     "id": "take",
+     "text": "Take objective 1 First Step Forward from the menu"
+    },
+    {
+     "id": "cs",
+     "text": "Speaking to Rolandienne plays the completion cutscene (event 993) with the doll"
+    },
+    {
+     "id": "reward",
+     "text": "Objective completes and awards the correct sparks, experience, item and memorandoll"
+    }
+   ]
+  },
+  {
+   "id": "guide-windurst",
+   "group": "Records of Eminence: start and guides",
+   "title": "Guide in Windurst Woods (Fhelm Jobeizat)",
+   "built": true,
+   "note": "Built 2026-12-25 (server 9f8d24d18b). Events and message ids checked in client data; not tested in game.",
+   "objectives": [
+    1
+   ],
+   "steps": [
+    {
+     "id": "intro",
+     "text": "Without the memorandoll, Fhelm Jobeizat plays the how-to-begin cutscene (event 849)"
+    },
+    {
+     "id": "take",
+     "text": "Take objective 1 First Step Forward from the menu"
+    },
+    {
+     "id": "cs",
+     "text": "Speaking to Fhelm Jobeizat plays the completion cutscene (event 848) with the doll"
+    },
+    {
+     "id": "reward",
+     "text": "Objective completes and awards the correct sparks and experience"
+    },
+    {
+     "id": "item",
+     "text": "First-time bonus item (6x item 4376) is received"
+    },
+    {
+     "id": "keyitem",
+     "text": "Memorandoll key item is received"
+    }
+   ]
+  },
+  {
+   "id": "guide-adoulin",
+   "group": "Records of Eminence: start and guides",
+   "title": "Guide in Western Adoulin (Eternal Flame)",
+   "built": true,
+   "note": "Built 2026-12-25 (server 9f8d24d18b). Events and message ids checked in client data; not tested in game.",
+   "objectives": [
+    1
+   ],
+   "steps": [
+    {
+     "id": "intro",
+     "text": "Without the memorandoll, Eternal Flame plays the how-to-begin cutscene (event 5080)"
+    },
+    {
+     "id": "take",
+     "text": "Take objective 1 First Step Forward from the menu"
+    },
+    {
+     "id": "cs",
+     "text": "Speaking to Eternal Flame plays the completion cutscene (event 5079) with the doll"
+    },
+    {
+     "id": "reward",
+     "text": "Objective completes and awards the correct sparks and experience"
+    },
+    {
+     "id": "item",
+     "text": "First-time bonus item (6x item 4376) is received"
+    },
+    {
+     "id": "keyitem",
+     "text": "Memorandoll key item is received"
+    }
+   ]
+  },
+  {
+   "id": "menu",
+   "group": "Records of Eminence: menu and log",
+   "title": "Objective menu",
+   "built": true,
+   "note": "",
+   "objectives": [],
+   "steps": [
+    {
+     "id": "list",
+     "text": "Objective list is populated after zoning in"
+    },
+    {
+     "id": "take",
+     "text": "An objective can be set as current"
+    },
+    {
+     "id": "multi",
+     "text": "Several objectives can be set at once"
+    },
+    {
+     "id": "done",
+     "text": "A completed objective is marked complete"
+    },
+    {
+     "id": "categories",
+     "text": "Each menu category opens and lists sensible entries"
+    },
+    {
+     "id": "drop",
+     "text": "A current objective can be dropped"
+    },
+    {
+     "id": "limit",
+     "text": "The current-objective limit (30) is enforced"
+    },
+    {
+     "id": "zone",
+     "text": "List and progress persist across zoning"
+    },
+    {
+     "id": "relog",
+     "text": "List and progress persist across relog and server restart"
+    }
+   ]
+  },
+  {
+   "id": "rewards",
+   "group": "Records of Eminence: menu and log",
+   "title": "Completion rewards",
+   "built": true,
+   "note": "",
+   "objectives": [],
+   "steps": [
+    {
+     "id": "sparks",
+     "text": "Completion awards the listed sparks and experience"
+    },
+    {
+     "id": "first",
+     "text": "First completion pays 3x sparks, later completions pay 1x"
+    },
+    {
+     "id": "balance",
+     "text": "Menu spark total refreshes on completion and when opened"
+    },
+    {
+     "id": "cap",
+     "text": "Sparks stop at the 99999 cap"
+    },
+    {
+     "id": "full",
+     "text": "Full inventory holds an item reward until it can be claimed from the menu"
+    },
+    {
+     "id": "off",
+     "text": "ENABLE_ROE = 0 switches the feature off cleanly"
+    }
+   ]
+  },
+  {
+   "id": "tutorial",
+   "group": "Records of Eminence: tutorial and kill objectives",
+   "title": "Tutorial objectives",
+   "built": true,
+   "note": "",
+   "objectives": [
+    2,
+    3,
+    4,
+    11
+   ],
+   "steps": [
+    {
+     "id": "kill1",
+     "text": "Vanquish One Enemy (2) completes on a kill outside a city"
+    },
+    {
+     "id": "fov",
+     "text": "Fields of Valor regime (3) completes on accepting"
+    },
+    {
+     "id": "heal",
+     "text": "Heal Without Using Magic (4) completes on /heal recovery"
+    },
+    {
+     "id": "gov",
+     "text": "Grounds of Valor regime (11) completes on accepting"
+    }
+   ]
+  },
+  {
+   "id": "kill-repeat",
+   "group": "Records of Eminence: tutorial and kill objectives",
+   "title": "Repeatable kill objective (e.g. Conflict: West Ronfaure, 215)",
+   "built": true,
+   "note": "",
+   "objectives": [
+    215
+   ],
+   "steps": [
+    {
+     "id": "progress",
+     "text": "Progress message on each qualifying kill"
+    },
+    {
+     "id": "zone",
+     "text": "Kills outside the objective's zone do not count"
+    },
+    {
+     "id": "complete",
+     "text": "Completion pays out"
+    },
+    {
+     "id": "reset",
+     "text": "Progress resets and the objective stays current"
+    }
+   ]
+  },
+  {
+   "id": "kill-party",
+   "group": "Records of Eminence: tutorial and kill objectives",
+   "title": "Kill objectives in a party or alliance",
+   "built": true,
+   "note": "",
+   "objectives": [],
+   "steps": [
+    {
+     "id": "party",
+     "text": "Party members with the objective get credit"
+    },
+    {
+     "id": "noxp",
+     "text": "A kill that gives no experience does not count"
+    }
+   ]
+  },
+  {
+   "id": "not-covered",
+   "group": "Records of Eminence: tutorial and kill objectives",
+   "title": "Objective types not implemented yet",
+   "built": false,
+   "note": "",
+   "objectives": [],
+   "steps": [
+    {
+     "id": "mobs",
+     "text": "Objectives needing mob names, families or ids"
+    },
+    {
+     "id": "triggers",
+     "text": "Non-kill triggers (crafting, gathering, missions, quests, job levels)"
+    },
+    {
+     "id": "timed",
+     "text": "Timed, daily, weekly and monthly objectives"
+    },
+    {
+     "id": "unity",
+     "text": "Unity objectives and accolades"
+    }
+   ]
+  },
+  {
+   "id": "shop-open",
+   "group": "Sparks of Eminence shop",
+   "title": "Shop menu",
+   "built": true,
+   "note": "",
+   "objectives": [],
+   "steps": [
+    {
+     "id": "bastok",
+     "text": "Isakoth opens the shop (event 26) after the memorandoll"
+    },
+    {
+     "id": "sandy",
+     "text": "Rolandienne opens the shop (event 995) after the memorandoll"
+    },
+    {
+     "id": "windy",
+     "text": "Fhelm Jobeizat opens the shop (event 850) after the memorandoll"
+    },
+    {
+     "id": "adoulin",
+     "text": "Eternal Flame opens the shop (event 5081) after the memorandoll"
+    },
+    {
+     "id": "pages",
+     "text": "Every menu page opens and the items match their names and prices"
+    },
+    {
+     "id": "balance",
+     "text": "Menu shows the current sparks and weekly remaining"
+    }
+   ]
+  },
+  {
+   "id": "shop-buy",
+   "group": "Sparks of Eminence shop",
+   "title": "Buying",
+   "built": true,
+   "note": "",
+   "objectives": [],
+   "steps": [
+    {
+     "id": "single",
+     "text": "Buying one item takes the sparks and gives the item"
+    },
+    {
+     "id": "stack",
+     "text": "Stacked entries give the right quantity"
+    },
+    {
+     "id": "books",
+     "text": "Skill books can be bought in numbers"
+    },
+    {
+     "id": "ammo",
+     "text": "Ammunition gives a full stack for one price"
+    },
+    {
+     "id": "poor",
+     "text": "Not enough sparks is refused with nothing taken"
+    },
+    {
+     "id": "full",
+     "text": "Full inventory is refused with nothing taken"
+    },
+    {
+     "id": "rare",
+     "text": "Rare item already owned is refused with nothing taken"
+    },
+    {
+     "id": "weekly",
+     "text": "Weekly limit (100000) is enforced and resets with the conquest tally"
+    }
+   ]
+  },
+  {
+   "id": "shop-missing",
+   "group": "Sparks of Eminence shop",
+   "title": "Not ported",
+   "built": false,
+   "note": "",
+   "objectives": [],
+   "steps": [
+    {
+     "id": "vouchers",
+     "text": "Voucher exchanges"
+    },
+    {
+     "id": "campaign",
+     "text": "Campaign items"
+    }
+   ]
+  },
+  {
+   "id": "tbt-start",
+   "group": "Quest: Teleports by Twilight",
+   "title": "Offer and accept (Nantoto, Lower Jeuno)",
+   "built": true,
+   "note": "",
+   "objectives": [
+    386
+   ],
+   "steps": [
+    {
+     "id": "gate",
+     "text": "Nantoto offers nothing without the memorandoll and 50 completed objectives"
+    },
+    {
+     "id": "offer",
+     "text": "Offer cutscene plays (event 20035)"
+    },
+    {
+     "id": "backout",
+     "text": "Backing out leaves the quest unaccepted and it is offered again"
+    },
+    {
+     "id": "accept",
+     "text": "Accepting adds the quest to Current"
+    },
+    {
+     "id": "msg",
+     "text": "New objective message is shown"
+    },
+    {
+     "id": "reminder",
+     "text": "Reminder (event 20036) shows which telepoints are left"
+    },
+    {
+     "id": "take",
+     "text": "Telepoint Pilgrimage (386) can be set from the menu"
+    }
+   ]
+  },
+  {
+   "id": "tbt-points",
+   "group": "Quest: Teleports by Twilight",
+   "title": "Six telepoint cutscenes",
+   "built": true,
+   "note": "",
+   "objectives": [],
+   "steps": [
+    {
+     "id": "holla",
+     "text": "La Theine Plateau (Holla), event 220"
+    },
+    {
+     "id": "dem",
+     "text": "Konschtat Highlands (Dem), event 924"
+    },
+    {
+     "id": "mea",
+     "text": "Tahrongi Canyon (Mea), event 924"
+    },
+    {
+     "id": "altepa",
+     "text": "Eastern Altepa Desert, event 71"
+    },
+    {
+     "id": "yhoator",
+     "text": "Yhoator Jungle, event 112"
+    },
+    {
+     "id": "vahzl",
+     "text": "Xarcabard (Vahzl), event 61"
+    },
+    {
+     "id": "repeat",
+     "text": "A visited telepoint behaves normally afterwards"
+    },
+    {
+     "id": "normal",
+     "text": "Telepoints behave normally without the quest or the objective set"
+    },
+    {
+     "id": "relog",
+     "text": "Visited telepoints persist across relog"
+    }
+   ]
+  },
+  {
+   "id": "tbt-finish",
+   "group": "Quest: Teleports by Twilight",
+   "title": "Completion",
+   "built": true,
+   "note": "",
+   "objectives": [
+    386
+   ],
+   "steps": [
+    {
+     "id": "objective",
+     "text": "Sixth telepoint completes Telepoint Pilgrimage (1500 sparks, 2500 exp)"
+    },
+    {
+     "id": "full",
+     "text": "With no free slot the quest stays open until vouchers can be held"
+    },
+    {
+     "id": "turnin",
+     "text": "Nantoto completion cutscene (20037) gives 3 copper vouchers"
+    },
+    {
+     "id": "done",
+     "text": "Quest moves to Completed"
+    },
+    {
+     "id": "after",
+     "text": "Nantoto's after-quest line (20038) plays"
+    }
+   ]
+  },
+  {
+   "id": "shifty",
+   "group": "Nantoto quest line: later quests",
+   "title": "Shifty Shades of Prey (100 objectives)",
+   "built": false,
+   "note": "",
+   "objectives": [
+    387
+   ],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Offer (20039) and accept; declining changes the next offer"
+    },
+    {
+     "id": "reminder",
+     "text": "Reminder (20040)"
+    },
+    {
+     "id": "objectives",
+     "text": "Related objectives can be completed"
+    },
+    {
+     "id": "turnin",
+     "text": "Completion (20041/20042) gives 5 vouchers"
+    }
+   ]
+  },
+  {
+   "id": "petals",
+   "group": "Nantoto quest line: later quests",
+   "title": "Petals of Recollection (103 objectives)",
+   "built": false,
+   "note": "",
+   "objectives": [
+    388
+   ],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Offer (20043) gives Ouka Ranman"
+    },
+    {
+     "id": "ranman",
+     "text": "Setting off the ouka ranman completes the objective"
+    }
+   ]
+  },
+  {
+   "id": "mocking",
+   "group": "Nantoto quest line: later quests",
+   "title": "To Kill Mocking Birds (150 objectives)",
+   "built": false,
+   "note": "",
+   "objectives": [],
+   "steps": [
+    {
+     "id": "reach",
+     "text": "150 completed objectives are reachable (server can progress 141)"
+    },
+    {
+     "id": "offer",
+     "text": "Offer (20045) and accept"
+    },
+    {
+     "id": "objectives",
+     "text": "Quest objectives can be completed"
+    },
+    {
+     "id": "turnin",
+     "text": "Completion (20047/20048) gives 12 vouchers"
+    }
+   ]
+  },
+  {
+   "id": "duberasson",
+   "group": "Nantoto quest line: later quests",
+   "title": "Duberasson quest in Western Adoulin",
+   "built": false,
+   "note": "",
+   "objectives": [],
+   "steps": [
+    {
+     "id": "research",
+     "text": "Confirm NPC, ids and steps"
+    }
+   ]
+  },
+  {
+   "id": "envelopes",
+   "group": "Nantoto quest line: later quests",
+   "title": "Envelope objectives (200-900 completed)",
+   "built": false,
+   "note": "",
+   "objectives": [],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Envelope menu (20054)"
+    },
+    {
+     "id": "flags",
+     "text": "Work out the event values"
+    },
+    {
+     "id": "complete",
+     "text": "Envelope objectives complete and pay out"
+    }
+   ]
+  },
+  {
+   "id": "q-golden",
+   "group": "Nantoto quests after To Kill Mocking Birds",
+   "title": "Golden Rule",
+   "built": false,
+   "note": "",
+   "objectives": [
+    528
+   ],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Quest is offered and accepted with its cutscene"
+    },
+    {
+     "id": "tasks",
+     "text": "Quest tasks can be done"
+    },
+    {
+     "id": "complete",
+     "text": "Completion cutscene and objective complete"
+    },
+    {
+     "id": "reward",
+     "text": "Reward is correct"
+    }
+   ]
+  },
+  {
+   "id": "q-impermanence",
+   "group": "Nantoto quests after To Kill Mocking Birds",
+   "title": "Impermanence",
+   "built": false,
+   "note": "",
+   "objectives": [
+    529
+   ],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Quest is offered and accepted with its cutscene"
+    },
+    {
+     "id": "tasks",
+     "text": "Quest tasks can be done"
+    },
+    {
+     "id": "complete",
+     "text": "Completion cutscene and objective complete"
+    },
+    {
+     "id": "reward",
+     "text": "Reward is correct"
+    }
+   ]
+  },
+  {
+   "id": "q-panta",
+   "group": "Nantoto quests after To Kill Mocking Birds",
+   "title": "Panta Rhei",
+   "built": false,
+   "note": "",
+   "objectives": [
+    530
+   ],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Quest is offered and accepted with its cutscene"
+    },
+    {
+     "id": "tasks",
+     "text": "Quest tasks can be done"
+    },
+    {
+     "id": "complete",
+     "text": "Completion cutscene and objective complete"
+    },
+    {
+     "id": "reward",
+     "text": "Reward is correct"
+    }
+   ]
+  },
+  {
+   "id": "q-leonine",
+   "group": "Nantoto quests after To Kill Mocking Birds",
+   "title": "Leonine Excruciation",
+   "built": false,
+   "note": "",
+   "objectives": [
+    531
+   ],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Quest is offered and accepted with its cutscene"
+    },
+    {
+     "id": "tasks",
+     "text": "Quest tasks can be done"
+    },
+    {
+     "id": "complete",
+     "text": "Completion cutscene and objective complete"
+    },
+    {
+     "id": "reward",
+     "text": "Reward is correct"
+    }
+   ]
+  },
+  {
+   "id": "q-shiver",
+   "group": "Nantoto quests after To Kill Mocking Birds",
+   "title": "Shiver Me Timbers",
+   "built": false,
+   "note": "",
+   "objectives": [
+    532
+   ],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Quest is offered and accepted with its cutscene"
+    },
+    {
+     "id": "tasks",
+     "text": "Quest tasks can be done"
+    },
+    {
+     "id": "complete",
+     "text": "Completion cutscene and objective complete"
+    },
+    {
+     "id": "reward",
+     "text": "Reward is correct"
+    }
+   ]
+  },
+  {
+   "id": "q-flow",
+   "group": "Nantoto quests after To Kill Mocking Birds",
+   "title": "Go With the Flow",
+   "built": false,
+   "note": "",
+   "objectives": [
+    701
+   ],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Quest is offered and accepted with its cutscene"
+    },
+    {
+     "id": "tasks",
+     "text": "Quest tasks can be done"
+    },
+    {
+     "id": "complete",
+     "text": "Completion cutscene and objective complete"
+    },
+    {
+     "id": "reward",
+     "text": "Reward is correct"
+    }
+   ]
+  },
+  {
+   "id": "q-ninety",
+   "group": "Nantoto quests after To Kill Mocking Birds",
+   "title": "Over Ninety-Thousand",
+   "built": false,
+   "note": "",
+   "objectives": [
+    926
+   ],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Quest is offered and accepted with its cutscene"
+    },
+    {
+     "id": "tasks",
+     "text": "Quest tasks can be done"
+    },
+    {
+     "id": "complete",
+     "text": "Completion cutscene and objective complete"
+    },
+    {
+     "id": "reward",
+     "text": "Reward is correct"
+    }
+   ]
+  },
+  {
+   "id": "q-minnow",
+   "group": "Nantoto quests after To Kill Mocking Birds",
+   "title": "Minnow Wrangler",
+   "built": false,
+   "note": "",
+   "objectives": [
+    927
+   ],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Quest is offered and accepted with its cutscene"
+    },
+    {
+     "id": "tasks",
+     "text": "Quest tasks can be done"
+    },
+    {
+     "id": "complete",
+     "text": "Completion cutscene and objective complete"
+    },
+    {
+     "id": "reward",
+     "text": "Reward is correct"
+    }
+   ]
+  },
+  {
+   "id": "q-cuts",
+   "group": "Nantoto quests after To Kill Mocking Birds",
+   "title": "A Thousand Cuts",
+   "built": false,
+   "note": "",
+   "objectives": [
+    928
+   ],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Quest is offered and accepted with its cutscene"
+    },
+    {
+     "id": "tasks",
+     "text": "Quest tasks can be done"
+    },
+    {
+     "id": "complete",
+     "text": "Completion cutscene and objective complete"
+    },
+    {
+     "id": "reward",
+     "text": "Reward is correct"
+    }
+   ]
+  },
+  {
+   "id": "q-valley",
+   "group": "Nantoto quests after To Kill Mocking Birds",
+   "title": "Disappointment Valley",
+   "built": false,
+   "note": "",
+   "objectives": [
+    929
+   ],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Quest is offered and accepted with its cutscene"
+    },
+    {
+     "id": "tasks",
+     "text": "Quest tasks can be done"
+    },
+    {
+     "id": "complete",
+     "text": "Completion cutscene and objective complete"
+    },
+    {
+     "id": "reward",
+     "text": "Reward is correct"
+    }
+   ]
+  },
+  {
+   "id": "q-remembrance",
+   "group": "Nantoto quests after To Kill Mocking Birds",
+   "title": "Remembrance of Flowers Past",
+   "built": false,
+   "note": "",
+   "objectives": [
+    930
+   ],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Quest is offered and accepted with its cutscene"
+    },
+    {
+     "id": "tasks",
+     "text": "Quest tasks can be done"
+    },
+    {
+     "id": "complete",
+     "text": "Completion cutscene and objective complete"
+    },
+    {
+     "id": "reward",
+     "text": "Reward is correct"
+    }
+   ]
+  },
+  {
+   "id": "q-grudge",
+   "group": "Nantoto quests after To Kill Mocking Birds",
+   "title": "Grudge",
+   "built": false,
+   "note": "",
+   "objectives": [
+    527
+   ],
+   "steps": [
+    {
+     "id": "offer",
+     "text": "Quest is offered and accepted with its cutscene"
+    },
+    {
+     "id": "tasks",
+     "text": "Quest tasks can be done"
+    },
+    {
+     "id": "complete",
+     "text": "Completion cutscene and objective complete"
+    },
+    {
+     "id": "reward",
+     "text": "Reward is correct"
+    }
+   ]
+  }
+ ],
+ "npcs": [
+  {
+   "id": "rolandienne",
+   "name": "Rolandienne",
+   "zone": "Southern San d'Oria",
+   "npcid": 17719638,
+   "events": "993, 994, 995",
+   "role": "Guide and sparks shop",
+   "built": true,
+   "group": "A.M.A.N. guides"
+  },
+  {
+   "id": "isakoth",
+   "name": "Isakoth",
+   "zone": "Bastok Markets",
+   "npcid": 17739953,
+   "events": "24, 25, 26",
+   "role": "Guide and sparks shop",
+   "built": true,
+   "group": "A.M.A.N. guides"
+  },
+  {
+   "id": "fhelm",
+   "name": "Fhelm Jobeizat",
+   "zone": "Windurst Woods",
+   "npcid": 17764603,
+   "events": "848, 849, 850",
+   "role": "Guide and sparks shop",
+   "built": true,
+   "note": "Events in client event list; script built, not tested in game. npc_list name is Felm_Jobeizat.",
+   "group": "A.M.A.N. guides"
+  },
+  {
+   "id": "eternal_flame",
+   "name": "Eternal Flame",
+   "zone": "Western Adoulin",
+   "npcid": 17826103,
+   "events": "5079, 5080, 5081",
+   "role": "Guide and sparks shop",
+   "built": true,
+   "group": "A.M.A.N. guides",
+   "note": "Events in client event list; script built, not tested in game."
+  },
+  {
+   "id": "nantoto",
+   "name": "Nantoto",
+   "zone": "Lower Jeuno",
+   "npcid": 17780982,
+   "events": "20035-20048, 20054",
+   "role": "Records of Eminence quests",
+   "built": true,
+   "note": "Only Teleports by Twilight is scripted",
+   "group": "Quest NPCs"
+  },
+  {
+   "id": "telepoints",
+   "name": "Telepoints (6)",
+   "zone": "La Theine, Konschtat, Tahrongi, E. Altepa, Yhoator, Xarcabard",
+   "npcid": null,
+   "events": "220, 924, 924, 71, 112, 61",
+   "role": "Teleports by Twilight",
+   "built": true,
+   "group": "Quest NPCs"
+  },
+  {
+   "id": "amanliaison",
+   "name": "A.M.A.N. Liaison",
+   "zone": "",
+   "npcid": null,
+   "events": "",
+   "role": "Captured in the 2021-01-12 tutorial set; not researched",
+   "built": false,
+   "group": "Not researched"
+  }
+ ],
+ "references": [
+  "DSP branch feature/records-of-eminence (not merged)",
+  "Retail captures: RoE playthrough captures (2021-01-12, 2023-05-02, 2023-09-16/17)",
+  "https://ffxiclopedia.fandom.com/wiki/Category:Records_of_Eminence",
+  "https://ffxiclopedia.fandom.com/wiki/Sparks_of_Eminence",
+  "https://ffxiclopedia.fandom.com/wiki/Nantoto"
+ ],
+ "quests": [
+  {
+   "id": "g-sandy",
+   "name": "Rolandienne (San d'Oria)",
+   "col": 0,
+   "after": [],
+   "needs": "Any one A.M.A.N. guide",
+   "reward": "",
+   "tests": [
+    "guide-sandoria"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "g-bastok",
+   "name": "Isakoth (Bastok)",
+   "col": 0,
+   "after": [],
+   "needs": "Any one A.M.A.N. guide",
+   "reward": "",
+   "tests": [
+    "guide-bastok"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "g-windy",
+   "name": "Fhelm Jobeizat (Windurst)",
+   "col": 0,
+   "after": [],
+   "needs": "Any one A.M.A.N. guide",
+   "reward": "",
+   "tests": [
+    "guide-windurst"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "g-adoulin",
+   "name": "Eternal Flame (Adoulin)",
+   "col": 0,
+   "after": [],
+   "needs": "Any one A.M.A.N. guide",
+   "reward": "",
+   "tests": [
+    "guide-adoulin"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "tutorial",
+   "name": "RoE menu and Tutorial",
+   "col": 1,
+   "after": [
+    "g-sandy",
+    "g-bastok",
+    "g-windy",
+    "g-adoulin"
+   ],
+   "needs": "First Step Forward",
+   "reward": "Unlocks the objective categories",
+   "tests": [
+    "menu",
+    "rewards",
+    "tutorial"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "teleports",
+   "name": "Teleports by Twilight",
+   "col": 2,
+   "after": [
+    "tutorial"
+   ],
+   "needs": "50 objectives completed",
+   "reward": "1500 sparks, 2500 exp, 3 Copper Vouchers",
+   "tests": [
+    "tbt-start",
+    "tbt-points",
+    "tbt-finish"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "shifty",
+   "name": "Shifty Shades of Prey",
+   "col": 3,
+   "after": [
+    "teleports"
+   ],
+   "needs": "100 objectives",
+   "reward": "1500 sparks, 2500 exp, 5 Copper Vouchers",
+   "tests": [
+    "shifty"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "petals",
+   "name": "Petals of Recollection",
+   "col": 4,
+   "after": [
+    "shifty"
+   ],
+   "needs": "103 objectives",
+   "reward": "9 sparks, 10 exp",
+   "tests": [
+    "petals"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "mocking",
+   "name": "To Kill Mocking Birds",
+   "col": 5,
+   "after": [
+    "petals"
+   ],
+   "needs": "150 objectives",
+   "reward": "12 Copper Vouchers, unlocks more quests",
+   "tests": [
+    "mocking",
+    "duberasson"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "golden",
+   "name": "Golden Rule",
+   "col": 6,
+   "after": [
+    "mocking"
+   ],
+   "needs": "200 objectives, Raise learned",
+   "reward": "30 sparks (10 on repeats), 200 exp",
+   "tests": [
+    "q-golden"
+   ],
+   "repeatable": true,
+   "source": "wiki"
+  },
+  {
+   "id": "impermanence",
+   "name": "Impermanence",
+   "col": 6,
+   "after": [
+    "mocking"
+   ],
+   "needs": "250 objectives, Kazham airship pass",
+   "reward": "1500 sparks, 2500 exp",
+   "tests": [
+    "q-impermanence"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "panta",
+   "name": "Panta Rhei",
+   "col": 6,
+   "after": [
+    "mocking"
+   ],
+   "needs": "300 objectives",
+   "reward": "1500 sparks, 2500 exp",
+   "tests": [
+    "q-panta"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "leonine",
+   "name": "Leonine Excruciation",
+   "col": 6,
+   "after": [
+    "mocking"
+   ],
+   "needs": "349 objectives, Heroes of Abyssea, The Truth Beckons",
+   "reward": "9000 sparks, 7000 exp",
+   "tests": [
+    "q-leonine"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "shiver",
+   "name": "Shiver Me Timbers",
+   "col": 6,
+   "after": [
+    "mocking"
+   ],
+   "needs": "393 objectives, level 75+, VW Op. 050",
+   "reward": "9000 sparks, 7000 exp",
+   "tests": [
+    "q-shiver"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "flow",
+   "name": "Go With the Flow",
+   "col": 6,
+   "after": [
+    "mocking"
+   ],
+   "needs": "473 objectives, level 20+ on some jobs",
+   "reward": "1500 sparks, 2500 exp",
+   "tests": [
+    "q-flow"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "ninety",
+   "name": "Over Ninety-Thousand",
+   "col": 7,
+   "after": [
+    "mocking"
+   ],
+   "needs": "Requirement not confirmed",
+   "reward": "",
+   "tests": [
+    "q-ninety"
+   ],
+   "repeatable": false,
+   "source": "client name; order from wiki"
+  },
+  {
+   "id": "minnow",
+   "name": "Minnow Wrangler",
+   "col": 7,
+   "after": [
+    "mocking"
+   ],
+   "needs": "Requirement not confirmed",
+   "reward": "",
+   "tests": [
+    "q-minnow"
+   ],
+   "repeatable": false,
+   "source": "client name; order from wiki"
+  },
+  {
+   "id": "cuts",
+   "name": "A Thousand Cuts",
+   "col": 7,
+   "after": [
+    "mocking"
+   ],
+   "needs": "Requirement not confirmed",
+   "reward": "",
+   "tests": [
+    "q-cuts"
+   ],
+   "repeatable": true,
+   "source": "client name; order not confirmed"
+  },
+  {
+   "id": "valley",
+   "name": "Disappointment Valley",
+   "col": 7,
+   "after": [
+    "mocking"
+   ],
+   "needs": "Requirement not confirmed",
+   "reward": "",
+   "tests": [
+    "q-valley"
+   ],
+   "repeatable": false,
+   "source": "client name; order not confirmed"
+  },
+  {
+   "id": "remembrance",
+   "name": "Remembrance of Flowers Past",
+   "col": 7,
+   "after": [
+    "mocking"
+   ],
+   "needs": "1000 objectives",
+   "reward": "7388 sparks, 37339 exp, 99 Copper Vouchers",
+   "tests": [
+    "q-remembrance"
+   ],
+   "repeatable": false,
+   "source": "wiki"
+  },
+  {
+   "id": "grudge",
+   "name": "Grudge",
+   "col": 7,
+   "after": [
+    "mocking"
+   ],
+   "needs": "Requirement not confirmed",
+   "reward": "",
+   "tests": [
+    "q-grudge"
+   ],
+   "repeatable": false,
+   "source": "client name; order not confirmed"
+  }
+ ]
+}
