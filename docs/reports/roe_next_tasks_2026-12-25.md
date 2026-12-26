@@ -6,7 +6,7 @@ Record results in the Toolkit at `/domains/roe`.
 
 Passed in game (owner): the four starter guides, the objective menu basics, sparks rewards, a single shop purchase, the Reclaimer in all three cities, the Teleports by Twilight offer and accept, and both monthly deed objectives (Experience Chains, Chocobo Races). The menu showed 2056 sparks and 30 deeds of heroism.
 
-The server code is on the DSP branch `feature/records-of-eminence` (commit `0b31cc2b0a`), which is not pushed or merged. The test server runs that commit.
+The server code is on the DSP branch `feature/records-of-eminence` (commit `0b31cc2b0a`), which is pushed to `valhalla` but not merged. The test server runs that commit.
 
 The test server's normal monster level cap is turned off (`NORMAL_MOB_MAX_LEVEL_RANGE_MIN` and `MAX` set to 0 in `scripts/globals/settings.lua`, previously 81 and 84). This is a local, uncommitted setting and affects every zone.
 
@@ -26,4 +26,4 @@ The test server's normal monster level cap is turned off (`NORMAL_MOB_MAX_LEVEL_
 2. **More objective triggers** (crafting, gathering, missions, quests, job levels) and objectives that need mob names or families.
 3. **Unity objectives and accolades.**
 4. **Validator rewards whose items are missing** from the server item table: decide whether to import them and verify each against the client.
-5. **Branch and merge**: push `feature/records-of-eminence` and merge it once the tests above are acceptable.
+5. **Merge**: merge `feature/records-of-eminence` once the tests above are acceptable.
