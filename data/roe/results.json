@@ -221,6 +221,12 @@
    "note": "Owner: all tests pass.",
    "by": "owner",
    "updated": "2026-12-25"
+  },
+  "step:reclaimer-trade:cities": {
+   "status": "pass",
+   "note": "Owner: tested and passed in all three cities",
+   "by": "owner",
+   "updated": "2026-12-25"
   }
  },
  "log": [
