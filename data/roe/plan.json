@@ -1007,7 +1007,7 @@
    "events": "848, 849, 850",
    "role": "Guide and sparks shop",
    "built": true,
-   "note": "Events in client event list; script built, not tested in game. npc_list name is Felm_Jobeizat.",
+   "note": "Events in client event list; First Step Forward passed in game 2026-12-25. npc_list name is Felm_Jobeizat.",
    "group": "A.M.A.N. guides"
   },
   {
@@ -1019,7 +1019,7 @@
    "role": "Guide and sparks shop",
    "built": true,
    "group": "A.M.A.N. guides",
-   "note": "Events in client event list; script built, not tested in game."
+   "note": "Events in client event list; First Step Forward passed in game 2026-12-25."
   },
   {
    "id": "nantoto",
