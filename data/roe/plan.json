@@ -175,6 +175,44 @@
    ]
   },
   {
+   "id": "validator-rewards",
+   "group": "A.M.A.N. Validator",
+   "title": "Validator: Deeds of Heroism rewards",
+   "built": true,
+   "note": "Ported from LandSandBoat (server c2969447b0). Not tested in game. Nothing earns deeds: set AMANDeeds with !setplayervar. 59 of 144 rewards and 110 of 484 voucher sets use items this server lacks.",
+   "objectives": [],
+   "steps": [
+    {
+     "id": "menu",
+     "text": "Talking opens the reward menu (event 669 Bastok, 3610 San d'Oria, 976 Windurst) showing the deed count"
+    },
+    {
+     "id": "claim",
+     "text": "With 10 or more deeds, claiming the first reward gives copper vouchers"
+    },
+    {
+     "id": "once",
+     "text": "A claimed reward cannot be claimed again"
+    },
+    {
+     "id": "missing",
+     "text": "A reward whose item the server lacks is refused and stays unclaimed"
+    },
+    {
+     "id": "keyitem",
+     "text": "Claiming a deed voucher gives the key item"
+    },
+    {
+     "id": "redeem",
+     "text": "Redeeming a deed voucher gives the chosen job's set and removes the key item"
+    },
+    {
+     "id": "cities",
+     "text": "Works in Bastok Markets, Southern San d'Oria and Windurst Woods"
+    }
+   ]
+  },
+  {
    "id": "menu",
    "group": "Records of Eminence: menu and log",
    "title": "Objective menu",
@@ -1099,6 +1137,39 @@
    "built": true,
    "group": "A.M.A.N. Reclaimer",
    "note": "Accepts the laic mantle only (600 marks); other accepted items and values are unknown."
+  },
+  {
+   "id": "validator_bastok",
+   "name": "A.M.A.N. Validator",
+   "zone": "Bastok Markets",
+   "npcid": 17740171,
+   "events": "669",
+   "role": "Deeds of Heroism rewards",
+   "built": true,
+   "group": "A.M.A.N. Validator",
+   "note": "Deeds cannot be earned yet."
+  },
+  {
+   "id": "validator_sandoria",
+   "name": "A.M.A.N. Validator",
+   "zone": "Southern San d'Oria",
+   "npcid": 17719931,
+   "events": "3610",
+   "role": "Deeds of Heroism rewards",
+   "built": true,
+   "group": "A.M.A.N. Validator",
+   "note": "Deeds cannot be earned yet."
+  },
+  {
+   "id": "validator_windurst",
+   "name": "A.M.A.N. Validator",
+   "zone": "Windurst Woods",
+   "npcid": 17764830,
+   "events": "976",
+   "role": "Deeds of Heroism rewards",
+   "built": true,
+   "group": "A.M.A.N. Validator",
+   "note": "Deeds cannot be earned yet."
   },
   {
    "id": "nantoto",
