@@ -535,8 +535,8 @@
    "id": "shifty",
    "group": "Nantoto quest line: later quests",
    "title": "Shifty Shades of Prey (100 objectives)",
-   "built": false,
-   "note": "",
+   "built": true,
+   "note": "Retail capture. The count of 100 is from the wiki. Culling the Darkness can be taken from the menu without the quest.",
    "objectives": [
     387
    ],
@@ -563,8 +563,8 @@
    "id": "petals",
    "group": "Nantoto quest line: later quests",
    "title": "Petals of Recollection (103 objectives)",
-   "built": false,
-   "note": "",
+   "built": true,
+   "note": "Retail capture; the in-progress reminder (20044) is matched by its dialog only. No quest-log entry.",
    "objectives": [
     388
    ],
@@ -583,8 +583,8 @@
    "id": "mocking",
    "group": "Nantoto quest line: later quests",
    "title": "To Kill Mocking Birds (150 objectives)",
-   "built": false,
-   "note": "",
+   "built": true,
+   "note": "Retail capture. Objective is Grudge (Yagudo High Priests, Castle Oztroja). The count of 150 is from the wiki.",
    "objectives": [],
    "steps": [
     {
@@ -596,12 +596,20 @@
      "text": "Offer (20045) and accept"
     },
     {
+     "id": "scene",
+     "text": "Castle Oztroja scene (99), then back to Lower Jeuno (20052) with the quest added"
+    },
+    {
+     "id": "reminder",
+     "text": "Reminder (20046) while Grudge is not done"
+    },
+    {
      "id": "objectives",
-     "text": "Quest objectives can be completed"
+     "text": "Grudge completes on a Yagudo High Priest kill, not on other Yagudo"
     },
     {
      "id": "turnin",
-     "text": "Completion (20047/20048) gives 12 vouchers"
+     "text": "Completion (20047) gives 12 vouchers, then 20048"
     }
    ]
   },
@@ -609,13 +617,21 @@
    "id": "duberasson",
    "group": "Nantoto quest line: later quests",
    "title": "Duberasson quest in Western Adoulin",
-   "built": false,
-   "note": "",
+   "built": true,
+   "note": "Retail capture. His letters scene at Nantoto (20054) is not built.",
    "objectives": [],
    "steps": [
     {
-     "id": "research",
-     "text": "Confirm NPC, ids and steps"
+     "id": "silent",
+     "text": "Says nothing before To Kill Mocking Birds is complete"
+    },
+    {
+     "id": "decline",
+     "text": "First talk (5110) can be declined"
+    },
+    {
+     "id": "accept",
+     "text": "Accepting plays 5111"
     }
    ]
   },
@@ -953,23 +969,15 @@
    "id": "q-grudge",
    "group": "Nantoto quests after To Kill Mocking Birds",
    "title": "Grudge",
-   "built": false,
-   "note": "",
+   "built": true,
+   "note": "Built as the objective inside To Kill Mocking Birds; it has no separate quest.",
    "objectives": [
     527
    ],
    "steps": [
     {
-     "id": "offer",
-     "text": "Quest is offered and accepted with its cutscene"
-    },
-    {
      "id": "tasks",
-     "text": "Quest tasks can be done"
-    },
-    {
-     "id": "complete",
-     "text": "Completion cutscene and objective complete"
+     "text": "Kill a Yagudo High Priest with the objective set"
     },
     {
      "id": "reward",

@@ -3847,7 +3847,7 @@
 "category": "Other",
 "section": "Nantoto quests",
 "category_source": "tracker",
-"in_server": false
+"in_server": true
 },
 {
 "id": 388,
@@ -3860,7 +3860,7 @@
 "category": "Other",
 "section": "Nantoto quests",
 "category_source": "tracker",
-"in_server": false
+"in_server": true
 },
 {
 "id": 389,
@@ -5030,7 +5030,7 @@
 "category": "Other",
 "section": "Nantoto quests",
 "category_source": "tracker",
-"in_server": false
+"in_server": true
 },
 {
 "id": 528,

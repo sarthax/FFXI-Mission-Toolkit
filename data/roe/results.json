@@ -2,19 +2,19 @@
  "results": {
   "step:guide-bastok:take": {
    "status": "pass",
-   "note": "Passed in game (first slice test)",
+   "note": "Owner: quest does not start until the objective is set in the menu; then it starts and awards sparks and rewards",
    "by": "owner",
    "updated": "2026-12-25"
   },
   "step:guide-bastok:cs": {
    "status": "pass",
-   "note": "Passed in game (first slice test)",
+   "note": "Owner: quest does not start until the objective is set in the menu; then it starts and awards sparks and rewards",
    "by": "owner",
    "updated": "2026-12-25"
   },
   "step:guide-bastok:reward": {
    "status": "pass",
-   "note": "Passed in game (first slice test)",
+   "note": "Owner: quest does not start until the objective is set in the menu; then it starts and awards sparks and rewards",
    "by": "owner",
    "updated": "2026-12-25"
   },
@@ -165,6 +165,24 @@
   "step:shop-buy:single": {
    "status": "pass",
    "note": "Passed in game 2026-12-25 (owner): bought two items, both received, sparks dropped by the same amount.",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-bastok:intro": {
+   "status": "pass",
+   "note": "Owner: quest does not start until the objective is set in the menu; then it starts and awards sparks and rewards",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-bastok:item": {
+   "status": "pass",
+   "note": "Owner: quest does not start until the objective is set in the menu; then it starts and awards sparks and rewards",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:guide-bastok:keyitem": {
+   "status": "pass",
+   "note": "Owner: quest does not start until the objective is set in the menu; then it starts and awards sparks and rewards",
    "by": "owner",
    "updated": "2026-12-25"
   }
