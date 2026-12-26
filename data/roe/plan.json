@@ -213,6 +213,36 @@
    ]
   },
   {
+   "id": "monthly-deeds",
+   "group": "A.M.A.N. Validator",
+   "title": "Monthly objectives that award Deeds of Heroism",
+   "built": true,
+   "note": "Server b5ba075707. Needs the game server rebuilt. Chocobo Races also needs chocobo racing and race viewing switched on. Monthly reset is on the first of the month (Japan time).",
+   "objectives": [],
+   "steps": [
+    {
+     "id": "take",
+     "text": "Chocobo Races (M) and Experience Chains (M) can be set in the Records of Eminence menu"
+    },
+    {
+     "id": "chain",
+     "text": "Reaching experience chain 5 completes Experience Chains and gives 10 deeds"
+    },
+    {
+     "id": "race",
+     "text": "Watching a race from the grandstand completes Chocobo Races and gives 10 deeds"
+    },
+    {
+     "id": "once",
+     "text": "A completed objective cannot be set again that month"
+    },
+    {
+     "id": "reset",
+     "text": "Both objectives can be set again after the month changes"
+    }
+   ]
+  },
+  {
    "id": "menu",
    "group": "Records of Eminence: menu and log",
    "title": "Objective menu",
