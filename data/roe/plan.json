@@ -137,6 +137,44 @@
    ]
   },
   {
+   "id": "reclaimer-trade",
+   "group": "A.M.A.N. Reclaimer",
+   "title": "Reclaimer: talk and trade a laic mantle",
+   "built": true,
+   "note": "Built 2026-12-25 (server 2749313531). Not tested in game. Needs the memorandoll.",
+   "objectives": [],
+   "steps": [
+    {
+     "id": "talk",
+     "text": "Talking to the Reclaimer plays the explanation (event 28 Bastok, 3545 San d'Oria, 891 Windurst)"
+    },
+    {
+     "id": "offer",
+     "text": "Trading one laic mantle (item 27618) offers 600 marks and shows the current total"
+    },
+    {
+     "id": "no",
+     "text": "Answering No keeps the mantle and adds no marks"
+    },
+    {
+     "id": "yes",
+     "text": "Answering Yes takes the mantle and shows the award and new total"
+    },
+    {
+     "id": "voucher",
+     "text": "Passing 1000 marks reports one copper voucher stored and keeps the remainder"
+    },
+    {
+     "id": "refuse",
+     "text": "Any other item gets the unable-to-trade message"
+    },
+    {
+     "id": "cities",
+     "text": "Works in Bastok Markets, Southern San d'Oria and Windurst Woods"
+    }
+   ]
+  },
+  {
    "id": "menu",
    "group": "Records of Eminence: menu and log",
    "title": "Objective menu",
@@ -1028,6 +1066,39 @@
    "built": true,
    "group": "A.M.A.N. guides",
    "note": "Events in client event list; First Step Forward passed in game 2026-12-25."
+  },
+  {
+   "id": "reclaimer_bastok",
+   "name": "A.M.A.N. Reclaimer",
+   "zone": "Bastok Markets",
+   "npcid": 17739955,
+   "events": "28, 29",
+   "role": "Buys equipment for reclamation marks",
+   "built": true,
+   "group": "A.M.A.N. Reclaimer",
+   "note": "Accepts the laic mantle only (600 marks); other accepted items and values are unknown."
+  },
+  {
+   "id": "reclaimer_sandoria",
+   "name": "A.M.A.N. Reclaimer",
+   "zone": "Southern San d'Oria",
+   "npcid": 17719640,
+   "events": "3545, 3546",
+   "role": "Buys equipment for reclamation marks",
+   "built": true,
+   "group": "A.M.A.N. Reclaimer",
+   "note": "Accepts the laic mantle only (600 marks); other accepted items and values are unknown."
+  },
+  {
+   "id": "reclaimer_windurst",
+   "name": "A.M.A.N. Reclaimer",
+   "zone": "Windurst Woods",
+   "npcid": 17764605,
+   "events": "891, 892",
+   "role": "Buys equipment for reclamation marks",
+   "built": true,
+   "group": "A.M.A.N. Reclaimer",
+   "note": "Accepts the laic mantle only (600 marks); other accepted items and values are unknown."
   },
   {
    "id": "nantoto",
