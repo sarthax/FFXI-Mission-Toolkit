@@ -185,6 +185,42 @@
    "note": "Owner: quest does not start until the objective is set in the menu; then it starts and awards sparks and rewards",
    "by": "owner",
    "updated": "2026-12-25"
+  },
+  "step:reclaimer-trade:talk": {
+   "status": "pass",
+   "note": "Owner: all tests pass.",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:reclaimer-trade:offer": {
+   "status": "pass",
+   "note": "Owner: all tests pass.",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:reclaimer-trade:no": {
+   "status": "pass",
+   "note": "Owner: all tests pass.",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:reclaimer-trade:yes": {
+   "status": "pass",
+   "note": "Owner: all tests pass. Database: mantle taken, marks added",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:reclaimer-trade:voucher": {
+   "status": "pass",
+   "note": "Owner: all tests pass. Database: 1 copper voucher, 200 marks left after two trades",
+   "by": "owner",
+   "updated": "2026-12-25"
+  },
+  "step:reclaimer-trade:refuse": {
+   "status": "pass",
+   "note": "Owner: all tests pass.",
+   "by": "owner",
+   "updated": "2026-12-25"
   }
  },
  "log": [
